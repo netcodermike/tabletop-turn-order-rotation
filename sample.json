@@ -1,0 +1,10 @@
+{
+  "players": [
+    "Tess",
+    "Mo",
+    "Eli",
+    "Cam"
+  ],
+  "seats_per_game": 3,
+  "rounds": 4
+}

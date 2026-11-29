@@ -1,0 +1,103 @@
+{
+  "command": [
+    "dotnet",
+    "bin/Debug/net8.0/App.dll"
+  ],
+  "expected": {
+    "rounds": 4,
+    "seats_per_game": 3,
+    "first_seat_spread": 0,
+    "schedule": [
+      {
+        "round": 1,
+        "seats": [
+          "Tess",
+          "Mo",
+          "Eli"
+        ],
+        "byes": [
+          "Cam"
+        ]
+      },
+      {
+        "round": 2,
+        "seats": [
+          "Mo",
+          "Eli",
+          "Cam"
+        ],
+        "byes": [
+          "Tess"
+        ]
+      },
+      {
+        "round": 3,
+        "seats": [
+          "Eli",
+          "Cam",
+          "Tess"
+        ],
+        "byes": [
+          "Mo"
+        ]
+      },
+      {
+        "round": 4,
+        "seats": [
+          "Cam",
+          "Tess",
+          "Mo"
+        ],
+        "byes": [
+          "Eli"
+        ]
+      }
+    ],
+    "audit": [
+      {
+        "player": "Tess",
+        "first_seats": 1,
+        "games": 3,
+        "byes": 1,
+        "seat_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "player": "Mo",
+        "first_seats": 1,
+        "games": 3,
+        "byes": 1,
+        "seat_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "player": "Eli",
+        "first_seats": 1,
+        "games": 3,
+        "byes": 1,
+        "seat_counts": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "player": "Cam",
+        "first_seats": 1,
+        "games": 3,
+        "byes": 1,
+        "seat_counts": [
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  }
+}
